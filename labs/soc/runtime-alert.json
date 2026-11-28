@@ -1,0 +1,10 @@
+{
+  "test_date": "2026-11-28",
+  "manager_version": "4.14.11",
+  "synthetic": true,
+  "rule_id": "5710",
+  "level": 5,
+  "description": "sshd: Attempt to login using a non-existent user",
+  "srcip": "192.0.2.4",
+  "location": "/var/ossec/logs/portfolio-test.log"
+}

@@ -1,0 +1,5 @@
+Prometheus exporter up: 1.0
+Prometheus error ratio: 0.03
+Grafana database: ok
+Grafana proxied Prometheus query: 100.0
+Provisioned dashboard panels: 3

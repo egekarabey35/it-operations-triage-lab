@@ -1,0 +1,9 @@
+2026-11-28 — isolated Samba directory database smoke test
+PASS: isolated Samba AD domain provisioned
+PASS: user and group membership verified
+PASS: disabled flag verified in actual AD database
+PASS: account re-enabled and state verified
+PASS: group access revoked
+PASS: test identity removed
+Version 4.17.12-Debian
+Exit code: 0

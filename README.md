@@ -11,3 +11,13 @@ DNS → TCP → HTTP; JSON diagnostics and exit status. Use only authorized syst
 - [GRC](labs/grc/README.md): synthetic risk register.
 - [FinOps](labs/finops/README.md): hypothetical cost comparison.
 These are AI-assisted practice projects. Tests prove only the tested behavior, not professional experience or production deployment. See test-results.txt and each lab's limitations.
+
+
+## Runtime verification (2026-11-28)
+
+- Monitoring: real Prometheus scrape and Grafana datasource/dashboard integration passed.
+- SOC: actual Wazuh manager ingested a synthetic SSH log and wrote rule 5710 to alerts.json.
+- Helpdesk: disposable Samba AD database user and group lifecycle checks passed.
+- Ansible: real localhost idempotence test passed.
+
+See the linked lab READMEs for reproduction commands and exact limitations. This is AI-assisted portfolio practice; test results do not certify the owner's individual competence or commercial experience.
