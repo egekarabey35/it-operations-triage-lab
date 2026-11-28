@@ -1,0 +1,18 @@
+test_degraded_integration (test_triage.Tests.test_degraded_integration) ... /usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_dns_failure (test_triage.Tests.test_dns_failure) ... ok
+test_dns_success (test_triage.Tests.test_dns_success) ... ok
+test_health_integration (test_triage.Tests.test_health_integration) ... ok
+test_http_503 (test_triage.Tests.test_http_503) ... ok
+test_http_success (test_triage.Tests.test_http_success) ... ok
+test_priority (test_triage.Tests.test_priority) ... ok
+test_reject_credentials (test_triage.Tests.test_reject_credentials) ... ok
+test_reject_invalid_scheme (test_triage.Tests.test_reject_invalid_scheme) ... ok
+test_tcp_failure (test_triage.Tests.test_tcp_failure) ... ok
+test_tcp_success (test_triage.Tests.test_tcp_success) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.026s
+
+OK
