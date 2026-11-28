@@ -26,3 +26,21 @@ class OperationsTests(unittest.TestCase):
         self.assertEqual(savings(data["baseline"],data["optimized"])["monthly_savings"],"38.10")
     def test_cost_invalid(self):
         with self.assertRaises(ValueError): monthly_cost([{"quantity":-1,"unit_price":1}])
+
+class MonitoringHttpTests(unittest.TestCase):
+    def test_scrape(self):
+        import threading
+        from http.server import HTTPServer
+        from urllib.request import urlopen
+        from labs.monitoring.exporter import Handler
+        server=HTTPServer(("127.0.0.1",0),Handler)
+        worker=threading.Thread(target=server.serve_forever,daemon=True)
+        worker.start()
+        try:
+            with urlopen("http://127.0.0.1:%s/metrics"%server.server_port,timeout=2) as response:
+                self.assertEqual(response.status,200)
+                self.assertIn("lab_requests_total 100",response.read().decode())
+        finally:
+            server.shutdown()
+            server.server_close()
+            worker.join()

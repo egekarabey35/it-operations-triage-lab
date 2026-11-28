@@ -1,3 +1,5 @@
+test_scrape (test_operations.MonitoringHttpTests.test_scrape) ... 127.0.0.1 - - [28/Nov/2026 21:12:10] "GET /metrics HTTP/1.1" 200 -
+ok
 test_cost_calculation (test_operations.OperationsTests.test_cost_calculation) ... ok
 test_cost_invalid (test_operations.OperationsTests.test_cost_invalid) ... ok
 test_helpdesk_gate (test_operations.OperationsTests.test_helpdesk_gate) ... ok
@@ -28,6 +30,8 @@ test_tcp_failure (test_triage.Tests.test_tcp_failure) ... ok
 test_tcp_success (test_triage.Tests.test_tcp_success) ... ok
 
 ----------------------------------------------------------------------
-Ran 26 tests in 0.024s
+Ran 27 tests in 0.532s
 
 OK
+
+Monitoring: loopback HTTP exporter test passed; Compose config validated. Prometheus and Grafana containers were not started.
