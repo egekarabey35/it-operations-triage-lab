@@ -21,3 +21,8 @@ These are AI-assisted practice projects. Tests prove only the tested behavior, n
 - Ansible: real localhost idempotence test passed.
 
 See the linked lab READMEs for reproduction commands and exact limitations. This is AI-assisted portfolio practice; test results do not certify the owner's individual competence or commercial experience.
+
+## Demonstrations and practice
+
+- [Grafana screenshot, short browser recording and runtime evidence](docs/demo/README.md)
+- [Technical interview practice exercises](docs/practice-guide.md)

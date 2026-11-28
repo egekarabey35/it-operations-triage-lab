@@ -34,4 +34,4 @@ Ran 27 tests in 0.532s
 
 OK
 
-Monitoring: loopback HTTP exporter test passed; Compose config validated. Prometheus and Grafana containers were not started.
+Monitoring: loopback HTTP exporter test passed; Compose config validated. This unit-test run did not start Prometheus/Grafana; a separate verified runtime run is documented in labs/monitoring/runtime-results.txt and docs/demo/monitoring-demo.txt.
