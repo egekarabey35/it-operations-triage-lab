@@ -1,0 +1,4 @@
+[
+ {"asset":"demo identity directory","risk":"excessive privileged access","likelihood":3,"impact":5,"owner":"IAM owner","mitigation":"Quarterly access review and MFA","reference":"NIST CSF 2.0 PR.AA / ISO 27001 access control"},
+ {"asset":"demo backup store","risk":"restore failure","likelihood":2,"impact":5,"owner":"IT operations","mitigation":"Document and test restoration","reference":"NIST CSF 2.0 RC.RP / ISO 27001 backup"}
+]

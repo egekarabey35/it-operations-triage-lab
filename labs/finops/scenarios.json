@@ -1,0 +1,1 @@
+{"baseline":[{"name":"compute","quantity":730,"unit_price":"0.10"},{"name":"storage","quantity":100,"unit_price":"0.08"}],"optimized":[{"name":"compute","quantity":365,"unit_price":"0.10"},{"name":"storage","quantity":80,"unit_price":"0.08"}]}

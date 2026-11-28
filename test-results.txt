@@ -1,3 +1,18 @@
+test_cost_calculation (test_operations.OperationsTests.test_cost_calculation) ... ok
+test_cost_invalid (test_operations.OperationsTests.test_cost_invalid) ... ok
+test_helpdesk_gate (test_operations.OperationsTests.test_helpdesk_gate) ... ok
+test_helpdesk_invalid (test_operations.OperationsTests.test_helpdesk_invalid) ... ok
+test_helpdesk_no_mutation (test_operations.OperationsTests.test_helpdesk_no_mutation) ... ok
+test_metrics_format (test_operations.OperationsTests.test_metrics_format) ... ok
+test_metrics_invalid (test_operations.OperationsTests.test_metrics_invalid) ... ok
+test_risk_high (test_operations.OperationsTests.test_risk_high) ... ok
+test_risk_invalid (test_operations.OperationsTests.test_risk_invalid) ... ok
+test_risk_low (test_operations.OperationsTests.test_risk_low) ... ok
+test_soc_below (test_operations.OperationsTests.test_soc_below) ... ok
+test_soc_benign (test_operations.OperationsTests.test_soc_benign) ... ok
+test_soc_sources (test_operations.OperationsTests.test_soc_sources) ... ok
+test_soc_threshold (test_operations.OperationsTests.test_soc_threshold) ... ok
+test_soc_window (test_operations.OperationsTests.test_soc_window) ... ok
 test_degraded_integration (test_triage.Tests.test_degraded_integration) ... /usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
   _warnings.warn(self.warn_message, ResourceWarning)
 ok
@@ -13,6 +28,6 @@ test_tcp_failure (test_triage.Tests.test_tcp_failure) ... ok
 test_tcp_success (test_triage.Tests.test_tcp_success) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.026s
+Ran 26 tests in 0.024s
 
 OK
